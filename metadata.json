@@ -1,0 +1,6 @@
+{
+  "name": "Luna Period Tracker",
+  "description": "An interactive, offline-first period and cycle tracker with insights, mood logging, secure appointments, encrypted health report exporting, and anonymous peer support forums.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
